@@ -1,0 +1,5 @@
+{
+  "name": "Math Problem Solver Templates",
+  "description": "An interactive web application that demonstrates solutions to trigonometry and compound interest problems using predefined visual templates. Users can switch between four different solved problems to see how the templates are utilized.",
+  "requestFramePermissions": []
+}
